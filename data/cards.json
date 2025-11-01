@@ -1,0 +1,20 @@
+[ 
+  { 
+    "id": "1", 
+    "title": "React Native", 
+    "description": "Apprends à créer des apps mobiles cross-platform.", 
+    "image": "https://miro.medium.com/v2/resize:fit:720/format:webp/1*xDi2csEAWxu95IEkaNdFUQ.png" 
+  }, 
+  { 
+    "id": "2", 
+    "title": "Expo", 
+    "description": "Démarre vite sans Android Studio ni Xcode.", 
+    "image": "https://avatars.githubusercontent.com/u/12504344?s=200&v=4" 
+  },
+  { 
+    "id": "3", 
+    "title": "Flexbox", 
+    "description": "Mets en page tes vues facilement.", 
+    "image": "https://dianapps.com/blog/wp-content/uploads/2023/05/Untitled-design-79.png" 
+  }
+] 
